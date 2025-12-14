@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-09T19:08:05 IST" name="BooksWagonSuite" finished-at="2025-12-09T19:08:52 IST" duration-ms="46869">
+    <groups>
+    </groups>
+    <test started-at="2025-12-09T19:08:05 IST" name="BooksWagonAllTests" finished-at="2025-12-09T19:08:52 IST" duration-ms="46869">
+      <class name="bookswagonTest.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:bookswagonTest.LoginTest@7c9d8e2]" started-at="2025-12-09T19:08:05 IST" name="setup" finished-at="2025-12-09T19:08:13 IST" duration-ms="8585" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="initPages(java.lang.reflect.Method)[pri:0, instance:bookswagonTest.LoginTest@7c9d8e2]" started-at="2025-12-09T19:08:13 IST" name="initPages" finished-at="2025-12-09T19:08:14 IST" duration-ms="23" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void bookswagonTest.LoginTest.loginWithExcelData() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="loginWithExcelData()[pri:0, instance:bookswagonTest.LoginTest@7c9d8e2]" started-at="2025-12-09T19:08:14 IST" name="loginWithExcelData" finished-at="2025-12-09T19:08:39 IST" duration-ms="25580" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithExcelData -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:bookswagonTest.LoginTest@7c9d8e2]" started-at="2025-12-09T19:08:39 IST" name="afterMethod" finished-at="2025-12-09T19:08:39 IST" duration-ms="9" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginWithExcelData status=SUCCESS method=LoginTest.loginWithExcelData()[pri:0, instance:bookswagonTest.LoginTest@7c9d8e2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:bookswagonTest.LoginTest@7c9d8e2]" started-at="2025-12-09T19:08:51 IST" name="tearDown" finished-at="2025-12-09T19:08:52 IST" duration-ms="313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- bookswagonTest.LoginTest -->
+      <class name="bookswagonTest.CartTest">
+        <test-method is-config="true" signature="initPages(java.lang.reflect.Method)[pri:0, instance:bookswagonTest.CartTest@7dc0f706]" started-at="2025-12-09T19:08:46 IST" name="initPages" finished-at="2025-12-09T19:08:46 IST" duration-ms="30" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void bookswagonTest.CartTest.goToCartAndBuyNow()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="goToCartAndBuyNow()[pri:0, instance:bookswagonTest.CartTest@7dc0f706]" started-at="2025-12-09T19:08:46 IST" name="goToCartAndBuyNow" finished-at="2025-12-09T19:08:47 IST" duration-ms="1259" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToCartAndBuyNow -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:bookswagonTest.CartTest@7dc0f706]" started-at="2025-12-09T19:08:47 IST" name="afterMethod" finished-at="2025-12-09T19:08:47 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=goToCartAndBuyNow status=SUCCESS method=CartTest.goToCartAndBuyNow()[pri:0, instance:bookswagonTest.CartTest@7dc0f706] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+      </class> <!-- bookswagonTest.CartTest -->
+      <class name="bookswagonTest.HomePageTest">
+        <test-method signature="openFictionBestsellerCategory()[pri:0, instance:bookswagonTest.HomePageTest@ae13544]" started-at="2025-12-09T19:08:39 IST" name="openFictionBestsellerCategory" finished-at="2025-12-09T19:08:41 IST" duration-ms="2089" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openFictionBestsellerCategory -->
+        <test-method is-config="true" signature="initPages(java.lang.reflect.Method)[pri:0, instance:bookswagonTest.HomePageTest@ae13544]" started-at="2025-12-09T19:08:39 IST" name="initPages" finished-at="2025-12-09T19:08:39 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void bookswagonTest.HomePageTest.openFictionBestsellerCategory()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:bookswagonTest.HomePageTest@ae13544]" started-at="2025-12-09T19:08:41 IST" name="afterMethod" finished-at="2025-12-09T19:08:41 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=openFictionBestsellerCategory status=SUCCESS method=HomePageTest.openFictionBestsellerCategory()[pri:0, instance:bookswagonTest.HomePageTest@ae13544] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+      </class> <!-- bookswagonTest.HomePageTest -->
+      <class name="bookswagonTest.ProductPageTest">
+        <test-method is-config="true" signature="initPages(java.lang.reflect.Method)[pri:0, instance:bookswagonTest.ProductPageTest@3d34d211]" started-at="2025-12-09T19:08:41 IST" name="initPages" finished-at="2025-12-09T19:08:41 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void bookswagonTest.ProductPageTest.selectBookAndAddToCart()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="selectBookAndAddToCart()[pri:0, instance:bookswagonTest.ProductPageTest@3d34d211]" started-at="2025-12-09T19:08:41 IST" name="selectBookAndAddToCart" finished-at="2025-12-09T19:08:46 IST" duration-ms="4831" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectBookAndAddToCart -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:bookswagonTest.ProductPageTest@3d34d211]" started-at="2025-12-09T19:08:46 IST" name="afterMethod" finished-at="2025-12-09T19:08:46 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=selectBookAndAddToCart status=SUCCESS method=ProductPageTest.selectBookAndAddToCart()[pri:0, instance:bookswagonTest.ProductPageTest@3d34d211] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+      </class> <!-- bookswagonTest.ProductPageTest -->
+      <class name="bookswagonTest.CheckoutTest">
+        <test-method is-config="true" signature="initPages(java.lang.reflect.Method)[pri:0, instance:bookswagonTest.CheckoutTest@4009e306]" started-at="2025-12-09T19:08:47 IST" name="initPages" finished-at="2025-12-09T19:08:47 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void bookswagonTest.CheckoutTest.fillAddressAndSave() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="fillAddressAndSave()[pri:0, instance:bookswagonTest.CheckoutTest@4009e306]" started-at="2025-12-09T19:08:47 IST" name="fillAddressAndSave" finished-at="2025-12-09T19:08:51 IST" duration-ms="4043" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillAddressAndSave -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:bookswagonTest.CheckoutTest@4009e306]" started-at="2025-12-09T19:08:51 IST" name="afterMethod" finished-at="2025-12-09T19:08:51 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=fillAddressAndSave status=SUCCESS method=CheckoutTest.fillAddressAndSave()[pri:0, instance:bookswagonTest.CheckoutTest@4009e306] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+      </class> <!-- bookswagonTest.CheckoutTest -->
+    </test> <!-- BooksWagonAllTests -->
+  </suite> <!-- BooksWagonSuite -->
+</testng-results>

@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="BooksWagonSuite" verbose="1">
+
+    <test name="BooksWagonAllTests">
+        <classes>
+            <class name="bookswagonTest.LoginTest"/>
+            <class name="bookswagonTest.HomePageTest"/>
+            <class name="bookswagonTest.ProductPageTest"/>
+            <class name="bookswagonTest.CartTest"/>
+            <class name="bookswagonTest.CheckoutTest"/>
+        </classes>
+    </test>
+
+</suite>
